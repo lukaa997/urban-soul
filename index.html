@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Soul | Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">URBAN<span>SOUL</span></a>
+
+    <nav class="nav">
+        <a href="#home" data-ka="მთავარი" data-en="Home">მთავარი</a>
+        <a href="#shop" data-ka="მაღაზია" data-en="Shop">მაღაზია</a>
+        <a href="#about" data-ka="ჩვენ შესახებ" data-en="About Us">ჩვენ შესახებ</a>
+        <a href="#contact" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <button class="language-button" id="languageButton">EN</button>
+
+    <button class="cart-button" id="cartButton">
+        <span id="cartLabel">კალათა</span>
+        <span id="cartCount">0</span>
+    </button>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">NEW STREETWEAR COLLECTION</p>
+
+            <h1>WEAR<br><span>YOUR SOUL</span></h1>
+
+            <p class="hero-text"
+               data-ka="ჩაიცვი შენი ხასიათი და აღმოაჩინე Urban Soul-ის ახალი კოლექცია."
+               data-en="Wear your attitude and discover the new Urban Soul collection.">
+                ჩაიცვი შენი ხასიათი და აღმოაჩინე Urban Soul-ის ახალი კოლექცია.
+            </p>
+
+            <a href="#shop"
+               class="main-button"
+               data-ka="კოლექციის ნახვა"
+               data-en="View Collection">
+                კოლექციის ნახვა
+            </a>
+        </div>
+
+        <div class="hero-shape">
+            <div class="shape-text">URBAN<br>SOUL</div>
+        </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+        <div class="section-heading">
+            <p class="tag"
+               data-ka="ჩვენი კოლექცია"
+               data-en="OUR COLLECTION">
+                ჩვენი კოლექცია
+            </p>
+
+            <h2
+                data-ka="რჩეული ტანსაცმელი"
+                data-en="Featured Clothing">
+                რჩეული ტანსაცმელი
+            </h2>
+        </div>
+
+        <div class="filters">
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="მოძებნე პროდუქტი..."
+                data-placeholder-ka="მოძებნე პროდუქტი..."
+                data-placeholder-en="Search products..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">ყველა პროდუქტი</option>
+                <option value="hoodie">ჰუდები</option>
+                <option value="tshirt">მაისურები</option>
+            </select>
+        </div>
+
+        <div class="products">
+            <article class="product-card" data-category="hoodie">
+                <div class="product-image">
+                    <img src="images/black-hoodie.jpg" alt="Black Hoodie">
+                    <span>NEW</span>
+                    <button class="favorite-button" aria-label="Favorite">♡</button>
+                </div>
+
+                <div class="product-info">
+                    <h3 data-ka="Urban Black Hoodie" data-en="Urban Black Hoodie">
+                        Urban Black Hoodie
+                    </h3>
+
+                    <p data-ka="შავი ჰუდი" data-en="Black Hoodie">
+                        შავი ჰუდი
+                    </p>
+
+                    <strong>89 ₾</strong>
+
+                    <div class="rating">
+                        <span>★★★★★</span>
+                        <small>4.9/5</small>
+                    </div>
+
+                    <label for="size-hoodie"
+                           data-ka="ზომა:"
+                           data-en="Size:">
+                        ზომა:
+                    </label>
+
+                    <select class="size-select" id="size-hoodie">
+                        <option value="S">S</option>
+                        <option value="M" selected>M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+
+                    <label for="quantity-hoodie"
+                           data-ka="რაოდენობა:"
+                           data-en="Quantity:">
+                        რაოდენობა:
+                    </label>
+
+                    <input class="quantity-input"
+                           id="quantity-hoodie"
+                           type="number"
+                           min="1"
+                           value="1">
+
+                    <button class="add-to-cart"
+                            data-ka="კალათაში დამატება"
+                            data-en="Add to Cart">
+                        კალათაში დამატება
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tshirt">
+                <div class="product-image">
+                    <img src="images/white-tshirts.jpg" alt="White T-Shirt">
+                    <span>HOT</span>
+                    <button class="favorite-button" aria-label="Favorite">♡</button>
+                </div>
+
+                <div class="product-info">
+                    <h3 data-ka="Soul White T-Shirt" data-en="Soul White T-Shirt">
+                        Soul White T-Shirt
+                    </h3>
+
+                    <p data-ka="თეთრი მაისური" data-en="White T-Shirt">
+                        თეთრი მაისური
+                    </p>
+
+                    <strong>49 ₾</strong>
+
+                    <div class="rating">
+                        <span>★★★★☆</span>
+                        <small>4.7/5</small>
+                    </div>
+
+                    <label for="size-white"
+                           data-ka="ზომა:"
+                           data-en="Size:">
+                        ზომა:
+                    </label>
+
+                    <select class="size-select" id="size-white">
+                        <option value="S">S</option>
+                        <option value="M" selected>M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+
+                    <label for="quantity-white"
+                           data-ka="რაოდენობა:"
+                           data-en="Quantity:">
+                        რაოდენობა:
+                    </label>
+
+                    <input class="quantity-input"
+                           id="quantity-white"
+                           type="number"
+                           min="1"
+                           value="1">
+
+                    <button class="add-to-cart"
+                            data-ka="კალათაში დამატება"
+                            data-en="Add to Cart">
+                        კალათაში დამატება
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tshirt">
+                <div class="product-image">
+                    <img src="images/black-tshirts.jpg" alt="Black T-Shirt">
+                    <span>NEW</span>
+                    <button class="favorite-button" aria-label="Favorite">♡</button>
+                </div>
+
+                <div class="product-info">
+                    <h3 data-ka="Urban Black T-Shirt" data-en="Urban Black T-Shirt">
+                        Urban Black T-Shirt
+                    </h3>
+
+                    <p data-ka="შავი მაისური" data-en="Black T-Shirt">
+                        შავი მაისური
+                    </p>
+
+                    <strong>55 ₾</strong>
+
+                    <div class="rating">
+                        <span>★★★★☆</span>
+                        <small>4.8/5</small>
+                    </div>
+
+                    <label for="size-black"
+                           data-ka="ზომა:"
+                           data-en="Size:">
+                        ზომა:
+                    </label>
+
+                    <select class="size-select" id="size-black">
+                        <option value="S">S</option>
+                        <option value="M" selected>M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+
+                    <label for="quantity-black"
+                           data-ka="რაოდენობა:"
+                           data-en="Quantity:">
+                        რაოდენობა:
+                    </label>
+
+                    <input class="quantity-input"
+                           id="quantity-black"
+                           type="number"
+                           min="1"
+                           value="1">
+
+                    <button class="add-to-cart"
+                            data-ka="კალათაში დამატება"
+                            data-en="Add to Cart">
+                        კალათაში დამატება
+                    </button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <p class="tag"
+           data-ka="ჩვენ შესახებ"
+           data-en="ABOUT URBAN SOUL">
+            ჩვენ შესახებ
+        </p>
+
+        <h2 data-ka="შენი სტილი. შენი ენერგია."
+            data-en="Your Style. Your Energy.">
+            შენი სტილი. შენი ენერგია.
+        </h2>
+
+        <p data-ka="Urban Soul ქმნის თანამედროვე streetwear ტანსაცმელს მათთვის, ვინც საკუთარ სტილს თავისუფლად გამოხატავს."
+           data-en="Urban Soul creates modern streetwear clothing for people who express their style freely.">
+            Urban Soul ქმნის თანამედროვე streetwear ტანსაცმელს მათთვის, ვინც საკუთარ სტილს თავისუფლად გამოხატავს.
+        </p>
+    </section>
+</main>
+
+<footer id="contact">
+    <section class="contact-section">
+        <p class="tag"
+           data-ka="დაგვიკავშირდი"
+           data-en="CONTACT US">
+            დაგვიკავშირდი
+        </p>
+
+        <h2
+            data-ka="მოგვწერე შეტყობინება"
+            data-en="Send Us a Message">
+            მოგვწერე შეტყობინება
+        </h2>
+
+       <form
+    id="contactForm"
+    class="contact-form"
+    action="https://formspree.io/f/mpprndgy"
+    method="POST"
+>
+    <input
+        type="text"
+        name="name"
+        placeholder="სახელი და გვარი"
+        data-placeholder-ka="სახელი და გვარი"
+        data-placeholder-en="Full name"
+        required
+    >
+
+    <input
+        type="email"
+        name="email"
+        placeholder="ელფოსტა"
+        data-placeholder-ka="ელფოსტა"
+        data-placeholder-en="Email"
+        required
+    >
+
+    <textarea
+        name="message"
+        placeholder="შენი შეტყობინება"
+        data-placeholder-ka="შენი შეტყობინება"
+        data-placeholder-en="Your message"
+        required
+    ></textarea>
+
+    <button
+        type="submit"
+        data-ka="გაგზავნა"
+        data-en="Send">
+        გაგზავნა
+    </button>
+</form>
+
+        <p id="contactMessage"></p>
+    </section>
+
+    <p class="copyright"
+       data-ka="© 2026 Urban Soul. ყველა უფლება დაცულია."
+       data-en="© 2026 Urban Soul. All rights reserved.">
+        © 2026 Urban Soul. ყველა უფლება დაცულია.
+    </p>
+</footer>
+
+
+<div class="cart-modal" id="cartModal">
+    <div class="cart-box">
+        <button class="close-cart" id="closeCart">×</button>
+
+        <h2 data-ka="შენი კალათა" data-en="Your Cart">
+            შენი კალათა
+        </h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            <span data-ka="საერთო თანხა:" data-en="Total:">
+                საერთო თანხა:
+            </span>
+            <strong id="cartTotal">0 ₾</strong>
+        </div>
+
+        <button class="checkout-button"
+                id="checkoutButton"
+                data-ka="შეკვეთის გაგრძელება"
+                data-en="Continue to Checkout">
+            შეკვეთის გაგრძელება
+        </button>
+    </div>
+</div>
+
+<div class="order-modal" id="orderModal">
+    <div class="order-box">
+        <button class="close-order" id="closeOrder">×</button>
+
+        <h2 data-ka="შეკვეთის გაფორმება" data-en="Checkout">
+            შეკვეთის გაფორმება
+        </h2>
+
+        <form id="orderForm"
+      action="https://formspree.io/f/mpprndgy"
+      method="POST">
+
+    <input
+        type="text"
+        name="customer_name"
+        placeholder="სახელი და გვარი"
+        data-placeholder-ka="სახელი და გვარი"
+        data-placeholder-en="Full name"
+        required
+    >
+
+    <input
+        type="tel"
+        name="phone"
+        placeholder="ტელეფონის ნომერი"
+        data-placeholder-ka="ტელეფონის ნომერი"
+        data-placeholder-en="Phone number"
+        required
+    >
+
+    <input
+        type="text"
+        name="address"
+        placeholder="მისამართი"
+        data-placeholder-ka="მისამართი"
+        data-placeholder-en="Address"
+        required
+    >
+
+    <button
+        type="submit"
+        class="confirm-button"
+        data-ka="შეკვეთის დადასტურება"
+        data-en="Confirm Order">
+        შეკვეთის დადასტურება
+    </button>
+</form>
+
+<p id="orderMessage"></p>
+
+    </div>
+</div>
+
+<div class="product-modal" id="productModal">
+    <div class="product-modal-box">
+        <button class="close-product" id="closeProduct">×</button>
+
+        <img id="modalProductImage" src="" alt="Product">
+
+        <div class="modal-product-info">
+            <h2 id="modalProductName"></h2>
+            <p id="modalProductDescription"></p>
+            <strong id="modalProductPrice"></strong>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
